@@ -1,0 +1,55 @@
+Introduction: The Coronavirus disease (COVID-19) pandemic which is an infectious disease caused by the SARS-CoV-2 virus had
+a profound impact on healthcare services worldwide, including the field of nuclear medicine. Understanding these effects is essential to
+optimize service delivery and patient management during future health crises.
+Purpose: This study aimed to assess the trends, demographic patterns, and pandemic-related impacts on diagnostic nuclear medicine
+procedures over four years at King Saud University Medical City (KSUMC), Riyadh, Saudi Arabia.
+Methods: A retrospective analysis was conducted on four years of data (2019–2022) from the Nuclear Medicine Department at King
+Saud University Medical City (KSUMC). The analysis included inpatients, outpatients, pre-admission, emergency cases, and business
+center outpatients. All diagnostic nuclear medicine procedures performed during this period were included, while therapeutic
+procedures were excluded. A total of 24,455 cases were reviewed, ensuring patient privacy through anonymous data collection.
+Results: The study revealed a significant gender distribution, with female patients comprising 69.4% of the total sample. The most
+frequently performed procedure was DEXA (Dual-energy X-ray absorptiometry), followed by cardiac procedures and Positron
+Emission Tomography (PET) scans. Outpatient admissions accounted for 87.0% of the total, while inpatient admissions accounted
+for 11.5%. The number of outpatient visits decreased during the COVID-19 pandemic due to lockdown measures and patients’ fear of
+visiting hospitals. Most procedures were conducted post-corona, with pre-corona procedures accounting for 38.6%. The pandemic also
+disrupted supply chains and distribution channels, impacting the availability of essential tracers like 99mTc/99Mo and 131I.
+Discussion: The study highlights the significant gender distribution in patient demographics and the impact of the COVID-19
+pandemic on nuclear medicine procedures at a single center in Riyadh, Saudi Arabia. The decrease in outpatient visits during the
+pandemic emphasizes the need for improved healthcare utilization and patient behavior. The disruptions in the supply chain underscore
+the importance of ensuring a stable and reliable supply of essential tracers during similar health crises.
+Keywords: COVID-19, pandemic, nuclear medicine, radiology, medical imaging
+Introduction
+Coronavirus Disease 2019 (COVID-19), caused by the severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2),
+was first identified in Wuhan, China, in December 2019. The virus rapidly spread across the globe and was declared
+a pandemic by the World Health Organization (WHO) in March 2020. By the end of 2023, more than 770 million
+confirmed cases and nearly 7 million deaths had been reported worldwide, with significant variation in mortality
+depending on geography, healthcare infrastructure, and population vulnerability. 1
+The overall case fatality rate has been estimated at approximately 0.9–1.1%, but rates ranged from <0.3% in wellresourced healthcare systems to >3% in resource-limited regions. Cumulative attack rates exceeded 20,000 cases per 100,000 population in parts of Europe and the Americas, while repeated waves of infection were driven by emerging
+variants of concern such as Alpha, Delta, and Omicron, which strained healthcare resources and contributed to fluctuating
+incidence and hospitalization rates. 1
+Although COVID-19 primarily presents as an acute respiratory illness, it is now widely recognized as a multisystem
+disease. Respiratory involvement remains central, with disease ranging from mild pneumonia to severe acute respiratory
+distress syndrome (ARDS), driven by alveolar injury, inflammatory cascades, and endothelial dysfunction, which may
+also lead to chronic pulmonary fibrosis in survivors.2
+Beyond the lungs, COVID-19 affects the endocrine system via angiotensin-converting enzyme 2 (ACE2) receptor
+expression in endocrine tissues, resulting in complications such as thyroiditis, adrenal dysfunction, and poor glycemic
+control, particularly in individuals with pre-existing diabetes.3
+The cardiovascular system is also affected, with myocarditis, arrhythmias, thromboembolic events, pericarditis, and
+heart failure reported, driven by direct viral injury, systemic inflammation, and hypercoagulability.4
+Neurological complications include anosmia, ageusia, encephalitis, stroke, and peripheral neuropathies, reflecting
+viral neurotropism, systemic inflammation, and microvascular injury.5
+In the Kingdom of Saudi Arabia (KSA), the first confirmed COVID-19 case was reported on March 2, 2020. By midApril 2022, official records documented 752,188 confirmed cases and 9,062 deaths, although excess mortality estimates
+suggest a wider range of 14,000–99,000 deaths. Crude infection rates decreased from approximately 12 cases per 1,000
+population in 2020–2021 to 3 cases per 1,000 in 2022–2023. The case fatality rate for March 2020–April 2022 was
+1.21%, equating to 25.38 deaths per 100,000 population, among the lowest globally. Mortality risk factors included older
+age, male sex, diabetes, hypertension, and cardiovascular comorbidities.6
+A seroprevalence study in July 2020 found that ~11% of the Saudi population had antibodies against SARS-CoV-2,
+with regional variation from 1.8% to 24.5%6 The pandemic has had substantial consequences for medical imaging
+services worldwide, including nuclear medicine. Several international and regional surveys reported marked reductions in
+patient volumes and procedure availability due to lockdowns, patient hesitancy, and reallocation of healthcare
+resources.7–9
+In Saudi Arabia, Alelyani et al documented a significant decline in imaging case volumes across the Aseer region10
+Similarly, global studies reported not only reduced nuclear medicine activity but also supply chain disruptions, delayed
+PET/CT examinations, and limitations in radiopharmaceutical availability11–13 These challenges necessitated rapid
+departmental restructuring to maintain essential diagnostic and therapeutic services while adhering to infection control
+guidelines.14,15
